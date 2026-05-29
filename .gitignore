@@ -1,0 +1,10 @@
+*.qcow2
+*.img
+*.iso
+*.pid
+downloads/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+images/SHA256SUMS
